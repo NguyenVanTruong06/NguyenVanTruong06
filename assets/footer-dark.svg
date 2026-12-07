@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 90" width="1200" height="90" role="img" aria-label="Keep learning. Keep building.">
+  <defs>
+    <linearGradient id="footer-bg-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="50%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0B1120"/>
+    </linearGradient>
+    <linearGradient id="footer-line-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#38BDF8"/>
+      <stop offset="75%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="8" y="8" width="1184" height="74" rx="16" fill="url(#footer-bg-dark)" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="64" y="8" width="1072" height="2" fill="url(#footer-line-dark)"/>
+
+  <circle cx="44" cy="46" r="4" fill="#38BDF8">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="60" y="51" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="13">NguyenVanTruong06 · Obsidian Studio</text>
+
+  <text x="1156" y="51" text-anchor="end" fill="#E2E8F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14.5" font-weight="600">Keep learning. Keep building.</text>
+</svg>
