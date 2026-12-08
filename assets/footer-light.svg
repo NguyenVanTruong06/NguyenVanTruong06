@@ -1,25 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 90" width="1200" height="90" role="img" aria-label="Keep learning. Keep building.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" height="72" role="img" aria-label="NguyenVanTruong06, UTH">
   <defs>
-    <linearGradient id="footer-bg-light" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#F8FAFC"/>
-      <stop offset="50%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#F8FAFC"/>
-    </linearGradient>
-    <linearGradient id="footer-line-light" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0284C7" stop-opacity="0"/>
-      <stop offset="25%" stop-color="#0284C7"/>
-      <stop offset="75%" stop-color="#0D9488"/>
-      <stop offset="100%" stop-color="#0D9488" stop-opacity="0"/>
-    </linearGradient>
+    <clipPath id="footer-clip-light">
+      <rect x="8" y="8" width="1184" height="56" rx="12"/>
+    </clipPath>
   </defs>
-
-  <rect x="8" y="8" width="1184" height="74" rx="16" fill="url(#footer-bg-light)" stroke="#CBD5E1" stroke-width="1.2"/>
-  <rect x="64" y="8" width="1072" height="2" fill="url(#footer-line-light)"/>
-
-  <circle cx="44" cy="46" r="4" fill="#0284C7">
-    <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/>
-  </circle>
-  <text x="60" y="51" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="13">NguyenVanTruong06 · Obsidian Studio</text>
-
-  <text x="1156" y="51" text-anchor="end" fill="#0F172A" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14.5" font-weight="600">Keep learning. Keep building.</text>
+  <g clip-path="url(#footer-clip-light)">
+    <rect x="8" y="8" width="1184" height="56" fill="#FFFFFF"/>
+    <rect x="8" y="8" width="4" height="56" fill="#0E7C5B"/>
+  </g>
+  <rect x="8.5" y="8.5" width="1183" height="55" rx="12" fill="none" stroke="#DDE2DE" stroke-width="1.2"/>
+  <text x="36" y="41" fill="#525B55" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="13">NguyenVanTruong06</text>
+  <text x="1164" y="41" text-anchor="end" fill="#0E7C5B" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" font-weight="600">@Chun · University of Transport HCMC</text>
 </svg>

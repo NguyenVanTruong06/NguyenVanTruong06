@@ -1,101 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Nguyen Van Truong (@Chun) — UTH IT Student and AI-Era Builder">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Nguyen Van Truong (@Chun), UTH IT Student">
   <defs>
     <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B1120"/>
-      <stop offset="55%" stop-color="#0F172A"/>
-      <stop offset="100%" stop-color="#0B1628"/>
+      <stop offset="0%" stop-color="#0B110E"/>
+      <stop offset="100%" stop-color="#0F1814"/>
     </linearGradient>
-    <radialGradient id="glow-cyan" cx="82%" cy="18%" r="55%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
-      <stop offset="60%" stop-color="#14B8A6" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#0B1120" stop-opacity="0"/>
+    <radialGradient id="emerald-glow-dark" cx="85%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#0E7C5B" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0B110E" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow-teal" cx="12%" cy="90%" r="45%">
-      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#0B1120" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38BDF8"/>
-      <stop offset="50%" stop-color="#14B8A6"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.15"/>
-    </linearGradient>
     <pattern id="grid-dark" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="1" stroke-opacity="0.55"/>
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1B2A22" stroke-width="1" stroke-opacity="0.6"/>
     </pattern>
-    <clipPath id="card-clip">
-      <rect x="8" y="8" width="1184" height="304" rx="20"/>
+    <clipPath id="clip-dark">
+      <rect x="8" y="8" width="1184" height="284" rx="16"/>
     </clipPath>
   </defs>
 
-  <g clip-path="url(#card-clip)">
-    <rect x="8" y="8" width="1184" height="304" fill="url(#bg-dark)"/>
-    <rect x="8" y="8" width="1184" height="304" fill="url(#grid-dark)"/>
-    <rect x="8" y="8" width="1184" height="304" fill="url(#glow-cyan)"/>
-    <rect x="8" y="8" width="1184" height="304" fill="url(#glow-teal)"/>
-    <rect x="8" y="8" width="1184" height="3" fill="url(#accent-line)"/>
+  <g clip-path="url(#clip-dark)">
+    <rect x="8" y="8" width="1184" height="284" fill="url(#bg-dark)"/>
+    <rect x="8" y="8" width="1184" height="284" fill="url(#grid-dark)"/>
+    <rect x="8" y="8" width="1184" height="284" fill="url(#emerald-glow-dark)"/>
+    <rect x="8" y="8" width="4" height="284" fill="#0E7C5B"/>
   </g>
-  <rect x="8.5" y="8.5" width="1183" height="303" rx="20" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="8.5" y="8.5" width="1183" height="283" rx="16" fill="none" stroke="#1F2D26" stroke-width="1.5"/>
 
-  <!-- Top bar -->
-  <circle cx="48" cy="44" r="5" fill="#334155"/>
-  <circle cx="66" cy="44" r="5" fill="#334155"/>
-  <circle cx="84" cy="44" r="5" fill="#334155"/>
-  <text x="106" y="48" fill="#64748B" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="13">~/NguyenVanTruong06/profile.md</text>
+  <!-- Left column: Identity -->
+  <text x="56" y="72" fill="#34B88A" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="12.5" font-weight="600" letter-spacing="1.6">UTH · HO CHI MINH CITY</text>
 
-  <!-- Status pill -->
-  <rect x="832" y="28" width="320" height="32" rx="16" fill="#111827" stroke="#1E293B" stroke-width="1"/>
-  <circle cx="854" cy="44" r="4.5" fill="#14B8A6">
-    <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
-  </circle>
-  <text x="870" y="48.5" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="600" letter-spacing="0.4">UTH IT STUDENT · AI-ERA BUILDER</text>
+  <text x="56" y="130" fill="#F2F6F4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.8">Nguyen Van Truong</text>
 
-  <!-- Main identity (left) -->
-  <text x="48" y="102" fill="#38BDF8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="13" font-weight="600" letter-spacing="1.8">HELLO, WORLD — I'M</text>
+  <text x="56" y="172" fill="#9BB0A5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18">IT student building Python tools, 3D web labs, and Flutter apps with AI.</text>
 
-  <text x="48" y="154" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.6">Nguyen Van Truong</text>
-
-  <rect x="536" y="125" width="84" height="30" rx="8" fill="#0E7490" fill-opacity="0.28" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1"/>
-  <text x="578" y="145" text-anchor="middle" fill="#38BDF8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="14" font-weight="600">@Chun</text>
-
-  <text x="48" y="196" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18.5">Building practical Python, Web/3D &amp; Mobile tools while learning with AI.</text>
-
-  <!-- Focus tags -->
+  <!-- Uniform rx=8 chips -->
   <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600">
-    <rect x="48" y="232" width="166" height="34" rx="8" fill="#111827" stroke="#1E293B" stroke-width="1"/>
-    <text x="131" y="254" text-anchor="middle" fill="#E2E8F0">Python &amp; Automation</text>
+    <rect x="56" y="210" width="82" height="34" rx="8" fill="#0E7C5B"/>
+    <text x="97" y="232" text-anchor="middle" fill="#FFFFFF">@Chun</text>
 
-    <rect x="226" y="232" width="166" height="34" rx="8" fill="#111827" stroke="#1E293B" stroke-width="1"/>
-    <text x="309" y="254" text-anchor="middle" fill="#E2E8F0">Web &amp; Three.js 3D</text>
+    <rect x="150" y="210" width="174" height="34" rx="8" fill="#13261F" stroke="#1F3A2E" stroke-width="1"/>
+    <text x="237" y="232" text-anchor="middle" fill="#D5E8DE">Python &amp; Automation</text>
 
-    <rect x="404" y="232" width="124" height="34" rx="8" fill="#111827" stroke="#1E293B" stroke-width="1"/>
-    <text x="466" y="254" text-anchor="middle" fill="#E2E8F0">Flutter Apps</text>
-
-    <rect x="540" y="232" width="140" height="34" rx="8" fill="#111827" stroke="#1E293B" stroke-width="1"/>
-    <text x="610" y="254" text-anchor="middle" fill="#38BDF8">UTH · Vietnam</text>
+    <rect x="336" y="210" width="160" height="34" rx="8" fill="#13261F" stroke="#1F3A2E" stroke-width="1"/>
+    <text x="416" y="232" text-anchor="middle" fill="#D5E8DE">Web 3D &amp; Mobile</text>
   </g>
 
-  <!-- Right studio terminal card -->
-  <rect x="772" y="88" width="380" height="186" rx="14" fill="#111827" fill-opacity="0.92" stroke="#1E293B" stroke-width="1.2"/>
-  <rect x="772" y="88" width="380" height="32" rx="14" fill="#0F172A"/>
-  <rect x="772" y="106" width="380" height="14" fill="#0F172A"/>
-  <line x1="772" y1="120" x2="1152" y2="120" stroke="#1E293B" stroke-width="1"/>
-  <text x="792" y="109" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="12" font-weight="600">focus.json</text>
-  <text x="1132" y="109" text-anchor="end" fill="#14B8A6" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="11.5">● active</text>
+  <!-- Right column: Profile summary card -->
+  <rect x="780" y="42" width="368" height="216" rx="12" fill="#111915" stroke="#1F2D26" stroke-width="1.2"/>
 
-  <g font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="13">
-    <text x="794" y="148" fill="#64748B">01</text>
-    <text x="822" y="148" fill="#38BDF8">"role"<tspan fill="#94A3B8">: </tspan><tspan fill="#A7F3D0">"UTH Student &amp; Apprentice"</tspan><tspan fill="#94A3B8">,</tspan></text>
+  <text x="806" y="77" fill="#9BB0A5" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="11.5" font-weight="600" letter-spacing="1.2">PROFILE SNAPSHOT</text>
+  <rect x="1030" y="58" width="94" height="26" rx="6" fill="#13261F" stroke="#0E7C5B" stroke-width="1"/>
+  <text x="1077" y="75" text-anchor="middle" fill="#86EFAC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600">Apprentice</text>
 
-    <text x="794" y="175" fill="#64748B">02</text>
-    <text x="822" y="175" fill="#38BDF8">"mode"<tspan fill="#94A3B8">: </tspan><tspan fill="#A7F3D0">"Human + AI Pair-Dev"</tspan><tspan fill="#94A3B8">,</tspan></text>
+  <line x1="806" y1="98" x2="1122" y2="98" stroke="#1F2D26" stroke-width="1"/>
 
-    <text x="794" y="202" fill="#64748B">03</text>
-    <text x="822" y="202" fill="#38BDF8">"core"<tspan fill="#94A3B8">: </tspan><tspan fill="#FDE68A">["Python", "TS", "Dart", "C++"]</tspan><tspan fill="#94A3B8">,</tspan></text>
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5">
+    <text x="806" y="130" fill="#8FA398">School</text>
+    <text x="1122" y="130" text-anchor="end" fill="#F2F6F4" font-weight="600">UTH (Vietnam)</text>
+    <line x1="806" y1="148" x2="1122" y2="148" stroke="#1F2D26" stroke-width="1"/>
 
-    <text x="794" y="229" fill="#64748B">04</text>
-    <text x="822" y="229" fill="#38BDF8">"goal"<tspan fill="#94A3B8">: </tspan><tspan fill="#A7F3D0">"Learn fast, ship real apps"</tspan></text>
+    <text x="806" y="178" fill="#8FA398">Stack</text>
+    <text x="1122" y="178" text-anchor="end" fill="#F2F6F4" font-weight="600">Python · TS · Dart · C++</text>
+    <line x1="806" y1="196" x2="1122" y2="196" stroke="#1F2D26" stroke-width="1"/>
 
-    <text x="794" y="256" fill="#64748B">05</text>
-    <text x="822" y="256" fill="#14B8A6">// open to learning &amp; collab</text>
+    <text x="806" y="226" fill="#8FA398">Workflow</text>
+    <text x="1122" y="226" text-anchor="end" fill="#34B88A" font-weight="600">Build first, learn deeper</text>
   </g>
 </svg>
